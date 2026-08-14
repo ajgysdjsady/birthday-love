@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Little Love Story ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="hearts"></div>
+
+  <!-- Music -->
+  <audio id="bgMusic" loop>
+    <source src="./music.mp3.mp3" type="audio/mpeg">
+  </audio>
+
+  <!-- Welcome -->
+  <section id="welcome" class="screen">
+    <div class="welcome-card">
+      <p class="tiny">I made something special for you...</p>
+      <h1>Are you ready? <span>❤️</span></h1>
+      <p class="sub">A little surprise made with love.</p>
+      <button id="startBtn" class="main-btn">✨ Open Your Surprise ✨</button>
+    </div>
+  </section>
+
+  <!-- Main website -->
+  <main id="mainSite" class="hidden">
+
+    <header class="hero">
+      <div class="music-control">
+        <button id="musicBtn" aria-label="Play or pause music">🎵</button>
+        <span id="musicText">Music Off</span>
+      </div>
+
+      <div class="hero-content">
+        <p class="eyebrow">A special day for a special person</p>
+        <h1>Happy Birthday,<br><span>My Love ❤️</span></h1>
+        <p id="birthdayText">
+          Today isn't just your birthday... it's the day the world became
+          a little more beautiful because you were born.
+        </p>
+        <a href="#letter" class="scroll-btn">Scroll down ↓</a>
+      </div>
+    </header>
+
+    <section class="section" id="letter">
+      <p class="section-label">💌 A little message</p>
+      <h2>For You</h2>
+      <div class="letter-card">
+        <p>
+          Happy Birthday to the person who makes ordinary days feel special.
+          Thank you for every smile, every laugh, every little moment, and
+          every memory we've made together.
+        </p>
+        <p>
+          I hope this new year of your life brings you everything beautiful
+          that you deserve. And I hope I get to be there for many more of
+          your birthdays. ❤️
+        </p>
+        <p class="signature">Forever yours,<br><strong>Ajwad ❤️</strong></p>
+      </div>
+    </section>
+
+    <!-- <section class="section memories">
+      <p class="section-label">📸 Our memories</p>
+      <h2>Little Moments, Big Memories</h2>
+
+      <div class="gallery">
+        <div class="photo-card">
+          <img src="photo1.jpg" alt="Our memory 1">
+          <p>Our favorite moment ❤️</p>
+        </div>
+        <div class="photo-card">
+          <img src="photo2.jpg" alt="Our memory 2">
+          <p>A day I'll never forget ✨</p>
+        </div>
+        <div class="photo-card">
+          <img src="photo3.jpg" alt="Our memory 3">
+          <p>One of my favorite memories 🥹</p>
+        </div>
+      </div>
+    </section> -->
+
+    <section class="section reasons">
+      <p class="section-label">🥰 Just because...</p>
+      <h2>Reasons I Love You</h2>
+
+      <div class="reason-grid">
+        <div class="reason">❤️<span>Your smile</span></div>
+        <div class="reason">✨<span>Your beautiful personality</span></div>
+        <div class="reason">🌷<span>The little things you do</span></div>
+        <div class="reason">🥹<span>The way you make me happy</span></div>
+        <div class="reason">💫<span>The memories we make</span></div>
+        <div class="reason">❤️<span>Simply... YOU</span></div>
+      </div>
+
+      <p class="forever">And I could keep going forever...</p>
+    </section>
+
+    <section class="section surprise-section">
+      <p class="section-label">🎁 One last thing</p>
+      <h2>Your Surprise</h2>
+      <p class="surprise-hint">There is something waiting for you...</p>
+
+      <button id="giftBtn" class="gift" aria-label="Open gift">
+        <span class="gift-box">🎁</span>
+        <span>Open me</span>
+      </button>
+
+      <div id="surprise" class="surprise hidden">
+        <div class="surprise-card">
+          <div class="big-heart">❤️</div>
+          <h3>You are my favorite person.</h3>
+          <p>
+            My favorite memory. My favorite smile. My favorite place to be.
+            And hopefully, my favorite future.
+          </p>
+          <p class="final-line">Happy Birthday, beautiful. ❤️</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>This website was made with ❤️ just for you.</p>
+      <p class="footer-small">Our story doesn't end here...</p>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
